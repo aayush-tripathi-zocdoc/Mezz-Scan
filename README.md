@@ -151,15 +151,6 @@ The longer-term goal is an accessibility-coverage layer — using the
 discovered surface area to drive `axe-core` / `jest-axe` tests on every
 regression cycle.
 
-## Limits
-
-Static analysis has blind spots; plan around them:
-
-- `React.lazy` / dynamic `import()` — runtime-loaded components aren't traced.
-- `React.createElement(...)` — JSX-only walker; constructor calls slip through.
-- `cloneElement` / render-prop trees — components passed via props can't be followed.
-- `dangerouslySetInnerHTML` — anything injected as raw HTML is invisible to AST.
-- CSS-only show/hide — render gates capture JS conditions; CSS toggles aren't tracked.
 
 Use /mezz-scan as the floor, and supplement when you hit one of these.
 
