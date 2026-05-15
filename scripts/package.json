@@ -1,0 +1,11 @@
+{
+  "name": "mezz-coverage-scanner",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@babel/parser": "^7.25.0",
+    "@babel/traverse": "^7.25.0",
+    "fast-glob": "^3.3.2"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "repos": [
+    { "org": "Zocdoc", "name": "frontend-monorepo" },
+    { "org": "Zocdoc", "name": "provider-fe-monorepo" },
+    { "org": "Zocdoc", "name": "frontend-common" },
+    { "org": "Zocdoc", "name": "provider-settings-webapp" },
+    { "org": "Zocdoc", "name": "zvs-video-visits-webapp" },
+    { "org": "Zocdoc", "name": "phone-bot-webapp" },
+    { "org": "Zocdoc", "name": "docgen-bob-modal" },
+    { "org": "Zocdoc", "name": "component-sdk" },
+    { "org": "Zocdoc", "name": "zebug" },
+    { "org": "Zocdoc", "name": "node-services" },
+    { "org": "Zocdoc", "name": "carsonogen" },
+    { "org": "Zocdoc", "name": "experimentflag-tracker" }
+  ]
+}
